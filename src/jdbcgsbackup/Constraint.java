@@ -1,6 +1,5 @@
 /*
- * Copyright (c) 2021 Huawei Technologies Co., Ltd
- * Copyright (c) 2012 Tomislav Gountchev <tomi@gountchev.net>
+ * Copyright (c) 2026 Huawei Technologies Co., Ltd
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
